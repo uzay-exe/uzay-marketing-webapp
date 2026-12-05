@@ -1,7 +1,49 @@
 {
-  "updated": "2026-12-05T01:30:07.247758+00:00",
+  "updated": "2026-12-05T10:07:25.290211+00:00",
   "source": "Anadolu Ajansı - Spor",
   "items": [
+    {
+      "title": "Trabzonspor, 22 sezon aradan sonra en iyi galibiyet serisi peşinde",
+      "link": "https://www.aa.com.tr/tr/spor/trabzonspor-22-sezon-aradan-sonra-en-iyi-galibiyet-serisi-pesinde/4148664",
+      "description": "Trendyol Süper Lig'in 14. haftasında yarın sahasında Arca Çorum FK ile karşılaşacak Trabzonspor, rakibini yenmesi halinde 22 sezon aradan sonra en iyi galibiyet serisini elde edecek.",
+      "pubDate": "Sat, 05 Dec 2026 11:14:15 +0300",
+      "image": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/05/thumbs_b_c_ebd4e10185e3b27b64e66ab22edbac1b.jpg"
+    },
+    {
+      "title": "Galatasaray 2026'daki 100. golüne ulaştı",
+      "link": "https://www.aa.com.tr/tr/spor/galatasaray-2026daki-100-golune-ulasti/4148639",
+      "description": "Galatasaray Futbol Takımı, 2026 yılındaki resmi maçlarda 100. golünü kaydetti.",
+      "pubDate": "Sat, 05 Dec 2026 11:05:16 +0300",
+      "image": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/05/thumbs_b_c_f1faa02cd29de9a9c33fade3eaab654c.jpg"
+    },
+    {
+      "title": "Beşiktaş'ın Sırp yıldızı Dusan Vlahovic'ten \"Süper\" başlangıç",
+      "link": "https://www.aa.com.tr/tr/spor/besiktasin-sirp-yildizi-dusan-vlahovicten-super-baslangic/4148636",
+      "description": "Beşiktaş'ın Sırp santrforu Dusan Vlahovic, siyah-beyazlı formayla gol krallığına ulaşan oyuncuların sezonun ilk bölümündeki performanslarını geride bıraktı.",
+      "pubDate": "Sat, 05 Dec 2026 11:01:13 +0300",
+      "image": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/05/thumbs_b_c_c75bda0b02dc6de308918e05f21666bb.jpg"
+    },
+    {
+      "title": "Trabzonspor, Süper Lig'de yarın Arca Çorum FK'yi konuk edecek",
+      "link": "https://www.aa.com.tr/tr/spor/trabzonspor-super-ligde-yarin-arca-corum-fkyi-konuk-edecek/4148626",
+      "description": "Trabzonspor, Trendyol Süper Lig'in 14. haftasında yarın Arca Çorum FK ile karşılaşacak.",
+      "pubDate": "Sat, 05 Dec 2026 10:44:44 +0300",
+      "image": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/05/thumbs_b_c_af8e4b31f17ee62136d5aa64c9e66574.jpg"
+    },
+    {
+      "title": "NBA Kupası'nda Mavericks'i 129-122 yenen Spurs yarı finale yükseldi",
+      "link": "https://www.aa.com.tr/tr/spor/nba-kupasinda-mavericksi-129-122-yenen-spurs-yari-finale-yukseldi/4148594",
+      "description": "Amerikan Basketbol Ligi (NBA) Kupası'nda deplasmanda Dallas Mavericks'i 129-122 mağlup eden San Antonio Spurs, yarı finale çıktı.",
+      "pubDate": "Sat, 05 Dec 2026 09:55:08 +0300",
+      "image": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/05/thumbs_b_c_4a4fc6a9ca552662dbd8f731a4ae6e49.jpg"
+    },
+    {
+      "title": "Beşiktaş ile Samsunspor Süper Lig'de 67. randevuda",
+      "link": "https://www.aa.com.tr/tr/spor/besiktas-ile-samsunspor-super-ligde-67-randevuda/4148590",
+      "description": "Beşiktaş ile Samsunspor, yarın İstanbul'da oynayacakları maçla Süper Lig'de 67. kez karşı karşıya gelecek.",
+      "pubDate": "Sat, 05 Dec 2026 09:51:21 +0300",
+      "image": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/05/thumbs_b_c_8b2c559ebb94233a61d90f5f53250bbd.jpg"
+    },
     {
       "title": "Beşiktaş Fuzul, sahasında Yunanistan ekibi Panathinaikos'a 84-72 yenildi",
       "link": "https://www.aa.com.tr/tr/spor/besiktas-fuzul-sahasinda-yunanistan-ekibi-panathinaikosa-84-72-yenildi/4148389",
@@ -43,48 +85,6 @@
       "description": "Otomobil sporcusu Ayhancan Güven, yeni sezonda Fusion takımıyla Formula E'de yarışacak.",
       "pubDate": "Fri, 04 Dec 2026 19:10:24 +0300",
       "image": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/04/thumbs_b_c_b0982130a137ed15e724dce1e9df904d.jpg"
-    },
-    {
-      "title": "Türkiye Genç Milli Kadın Golbol Takımı, dünya ikincisi oldu",
-      "link": "https://www.aa.com.tr/tr/spor/turkiye-genc-milli-kadin-golbol-takimi-dunya-ikincisi-oldu/4148033",
-      "description": "Dünya Gençler Golbol Şampiyonası'nda mücadele eden Türkiye'nin kadın takımı gümüş madalya kazandı.",
-      "pubDate": "Fri, 04 Dec 2026 17:02:29 +0300",
-      "image": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/04/thumbs_b_c_0e37527c19fd464c53f1c0d6014aebd4.jpg"
-    },
-    {
-      "title": "Amed Sportif Faaliyetler, sahasında bugün Corendon Alanyaspor'u konuk edecek",
-      "link": "https://www.aa.com.tr/tr/spor/amed-sportif-faaliyetler-sahasinda-bugun-corendon-alanyasporu-konuk-edecek/4148034",
-      "description": "Amed Sportif Faaliyetler, Trendyol Süper Lig'in 14. haftasında bugün sahasında Corendon Alanyaspor ile karşılaşacak.",
-      "pubDate": "Fri, 04 Dec 2026 17:02:44 +0300",
-      "image": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/04/thumbs_b_c_80ec499059c2837d877aa09d1416b86d.jpg"
-    },
-    {
-      "title": "EURO 2028 Elemeleri'nde grup kuraları Belfast'ta çekilecek",
-      "link": "https://www.aa.com.tr/tr/spor/euro-2028-elemelerinde-grup-kuralari-belfastta-cekilecek/4147901",
-      "description": "A Milli Futbol Takımı'nın da yer alacağı 2028 Avrupa Şampiyonası (EURO 2028) Elemeleri'nde grup kura çekimi, 6 Aralık Pazar günü gerçekleştirilecek.",
-      "pubDate": "Fri, 04 Dec 2026 15:30:18 +0300",
-      "image": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/04/thumbs_b_c_f052468a860753f2048e45448a1ec30c.jpg"
-    },
-    {
-      "title": "Ziraat Türkiye Kupası'da 5. eleme turu kura çekimi yapıldı",
-      "link": "https://www.aa.com.tr/tr/spor/ziraat-turkiye-kupasida-5-eleme-turu-kura-cekimi-yapildi/4147917",
-      "description": "Ziraat Türkiye Kupası 5. Eleme Turu kura çekimi gerçekleştirildi.",
-      "pubDate": "Fri, 04 Dec 2026 15:49:25 +0300",
-      "image": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/04/thumbs_b_c_bf5f75426e585d09def336fef423cd72.jpg"
-    },
-    {
-      "title": "Manchester United'daki çöküş sürerken taraftarların tepkisi büyüyor",
-      "link": "https://www.aa.com.tr/tr/spor/manchester-uniteddaki-cokus-surerken-taraftarlarin-tepkisi-buyuyor/4147514",
-      "description": "Manchester United'daki kötü gidişat devam ederken taraftarların sabrı ve umudu da giderek azalıyor.",
-      "pubDate": "Fri, 04 Dec 2026 11:15:20 +0300",
-      "image": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/04/thumbs_b_c_8e2b492923bbf5a0cc178e51c62e1a78.jpg"
-    },
-    {
-      "title": "Formula 1'de son durak Abu Dabi",
-      "link": "https://www.aa.com.tr/tr/spor/formula-1de-son-durak-abu-dabi/4147552",
-      "description": "Formula 1 Dünya Şampiyonası'nda heyecan, sezonun 23. ve son ayağı Abu Dabi Grand Prix'siyle tamamlanacak.",
-      "pubDate": "Fri, 04 Dec 2026 11:37:49 +0300",
-      "image": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/04/thumbs_b_c_b7f30fad905846b79f54c54ddd13ae4e.jpg"
     }
   ]
 }
