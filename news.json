@@ -1,7 +1,63 @@
 {
-  "updated": "2026-12-24T02:12:19.581831+00:00",
+  "updated": "2026-12-24T09:47:52.436764+00:00",
   "source": "Anadolu Ajansı - Spor",
   "items": [
+    {
+      "title": "Süleyman Seba'nın hatıraları Beşiktaşlılarla buluşuyor",
+      "link": "https://www.aa.com.tr/tr/spor/suleyman-sebanin-hatiralari-besiktaslilarla-bulusuyor/4169477",
+      "description": "Beşiktaş Kulübü Divan Kurulu Başkanı Ahmet Ürkmezgil, Süleyman Seba Hatıra Merkezi'ni tanıttı.",
+      "pubDate": "Thu, 24 Dec 2026 11:02:19 +0300",
+      "image": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/24/thumbs_b_c_d7029f9a5eaca83be1a43df93bdca484.jpg"
+    },
+    {
+      "title": "Milli tekvandocular, 2026 yılında \"561 madalya\" kazandı",
+      "link": "https://www.aa.com.tr/tr/spor/milli-tekvandocular-2026-yilinda-561-madalya-kazandi/4169549",
+      "description": "Türkiye Tekvando Federasyonu Başkanı Bahri Tanrıkulu, 2026 yılında uluslararası organizasyonlarda 561 madalya kazanarak başarılarını sürdürdüklerini söyledi.",
+      "pubDate": "Thu, 24 Dec 2026 11:19:49 +0300",
+      "image": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/24/thumbs_b_c_94e6958c2cda0522fa9ab3a36b58b0bb.jpg"
+    },
+    {
+      "title": "Basketbol Avrupa Ligi'nde sezonun ilk yarısı tamamlandı",
+      "link": "https://www.aa.com.tr/tr/spor/basketbol-avrupa-liginde-sezonun-ilk-yarisi-tamamlandi/4169616",
+      "description": "Avrupa'nın basketbolda kulüpler bazındaki \"1 numaralı\" organizasyonu olan Avrupa Ligi'nde 2026-2027 sezonunun ilk yarısı tamamlandı.",
+      "pubDate": "Thu, 24 Dec 2026 11:55:10 +0300",
+      "image": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/24/thumbs_b_c_635d4c9054f298f0fe1aea9d99874e1b.jpg"
+    },
+    {
+      "title": "Halkbank Kadınlar Türkiye Kupası'nda dörtlü final yarın başlayacak",
+      "link": "https://www.aa.com.tr/tr/spor/halkbank-kadinlar-turkiye-kupasinda-dortlu-final-yarin-baslayacak/4169596",
+      "description": "Halkbank Kadınlar Basketbol Türkiye Kupası'nda dörtlü finali yarın Kocaeli'de başlayacak.",
+      "pubDate": "Thu, 24 Dec 2026 11:45:40 +0300",
+      "image": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/24/thumbs_b_c_42620357419c6363fd5e6e7ed1fd77d9.jpg"
+    },
+    {
+      "title": "Süper Lig'in en genci 17, en tecrübelisi 39 yaşında",
+      "link": "https://www.aa.com.tr/tr/spor/super-ligin-en-genci-17-en-tecrubelisi-39-yasinda/4169578",
+      "description": "Trendyol Süper Lig'de geride kalan 16 haftada 17 yaşındaki genç yeteneklerden 39 yaşındaki tecrübeli isimlere kadar farklı kuşaklardan 449 futbolcu forma giyerken, ligin en genç ve en yaşlı oyuncusu arasında 22 yılı aşkın yaş farkı oluştu.",
+      "pubDate": "Thu, 24 Dec 2026 11:36:49 +0300",
+      "image": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/24/thumbs_b_c_7871d5317a7e9f4cac4fb512acd44aac.jpg"
+    },
+    {
+      "title": "Süper Lig'in ilk yarısında \"kaleyi şaşıranlar\"",
+      "link": "https://www.aa.com.tr/tr/spor/super-ligin-ilk-yarisinda-kaleyi-sasiranlar/4169555",
+      "description": "Trendyol Süper Lig'in 16 haftalık ilk bölümünde futbolcular, 9 kez kendi kalesine gol atma talihsizliği yaşadı.",
+      "pubDate": "Thu, 24 Dec 2026 11:22:50 +0300",
+      "image": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/24/thumbs_b_c_2521aa7fef31a4861dd8d5bb88978134.jpg"
+    },
+    {
+      "title": "Türk kulüplerinin FIBA organizasyonlarındaki rakipleri belli oldu",
+      "link": "https://www.aa.com.tr/tr/spor/turk-kuluplerinin-fiba-organizasyonlarindaki-rakipleri-belli-oldu/4169460",
+      "description": "Türk erkek basketbol takımlarının Basketbol Şampiyonlar Ligi ve FIBA Avrupa Kupası'ndaki üst tur rakipleri belli oldu.",
+      "pubDate": "Thu, 24 Dec 2026 10:55:15 +0300",
+      "image": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/24/thumbs_b_c_0c32628db69210ae0e47b205c3ba549c.jpg"
+    },
+    {
+      "title": "Basketbol Süper Ligi'nde 13. haftanın perdesi yarın açılacak",
+      "link": "https://www.aa.com.tr/tr/spor/basketbol-super-liginde-13-haftanin-perdesi-yarin-acilacak/4169430",
+      "description": "Türkiye Sigorta Basketbol Süper Ligi'nde 13. hafta, yarınki tek maçla başlayacak.",
+      "pubDate": "Thu, 24 Dec 2026 10:40:04 +0300",
+      "image": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/24/thumbs_b_c_986d2f229f9d806a29fa7d1be284411c.jpg"
+    },
     {
       "title": "Milli judocu Emir'in \"olimpiyat şampiyonluğu\" hedefi",
       "link": "https://www.aa.com.tr/tr/spor/milli-judocu-emirin-olimpiyat-sampiyonlugu-hedefi/4169256",
@@ -29,62 +85,6 @@
       "description": "A Milli Satranç Takımı'nda antrenörlüğe Hint GM Ramachandran Balagurunadan Ramesh getirildi.",
       "pubDate": "Wed, 23 Dec 2026 22:40:41 +0300",
       "image": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_224baaf30987aa34975d7dfadea51a61.jpg"
-    },
-    {
-      "title": "Galatasaray, RAMS Park'ın zeminini yeniliyor",
-      "link": "https://www.aa.com.tr/tr/spor/galatasaray-rams-parkin-zeminini-yeniliyor/4168825",
-      "description": "Galatasaray Kulübü, Ali Sami Yen Spor Kompleksi RAMS Park'ın zeminini yenileme çalışmalarını sürdürüyor.",
-      "pubDate": "Wed, 23 Dec 2026 17:08:46 +0300",
-      "image": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_8b7365519f8765857d523b3f3c930f9a.jpg"
-    },
-    {
-      "title": "Etnospor Kültür Festivali'nin 2027'de Rusya'da düzenlenmesi planlanıyor",
-      "link": "https://www.aa.com.tr/tr/spor/etnospor-kultur-festivalinin-2027de-rusyada-duzenlenmesi-planlaniyor/4168809",
-      "description": "Yurt dışında ilk kez bu yıl Suudi Arabistan'da düzenlenen Etnospor Kültür Festivali'nin gelecek yıl Rusya'da gerçekleştirilmesi için görüşmeler yapıldı.",
-      "pubDate": "Wed, 23 Dec 2026 16:58:44 +0300",
-      "image": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_e49715195b11c08624e431141c6f1d99.jpg"
-    },
-    {
-      "title": "Galatasaray Çağdaş Faktoring'in başantrenörlük görevine Ekrem Memnun getirildi",
-      "link": "https://www.aa.com.tr/tr/spor/galatasaray-cagdas-faktoringin-basantrenorluk-gorevine-ekrem-memnun-getirildi/4168771",
-      "description": "Galatasaray Çağdaş Faktoring Kadın Basketbol Takımı'nda başantrenörlük görevine Ekrem Memnun getirildi.",
-      "pubDate": "Wed, 23 Dec 2026 16:41:25 +0300",
-      "image": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_ae4ed2f98c0def9f1e929d9bcea6e548.jpg"
-    },
-    {
-      "title": "Gençlerbirliği, Ziraat Türkiye Kupası'nda son 16 turuna yükseldi",
-      "link": "https://www.aa.com.tr/tr/spor/genclerbirligi-ziraat-turkiye-kupasinda-son-16-turuna-yukseldi/4168650",
-      "description": "Ziraat Türkiye Kupası'nda 5. eleme turunda, Gençlerbirliği, deplasmanda Bandırmaspor'u 2-0 yendi. Kırmızı-siyahlı ekip, bu skorla son 16 turuna yükseldi.",
-      "pubDate": "Wed, 23 Dec 2026 15:36:15 +0300",
-      "image": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_e64458b463bacacd75d817ca234c7ae5.jpg"
-    },
-    {
-      "title": "Fenerbahçe Başkan Vekili Göktürk görevinden istifa etti",
-      "link": "https://www.aa.com.tr/tr/spor/fenerbahce-baskan-vekili-gokturk-gorevinden-istifa-etti/4168655",
-      "description": "Fenerbahçe Kulübü Başkan Vekili Barış Göktürk, görevinden istifa ettiğini açıkladı.",
-      "pubDate": "Wed, 23 Dec 2026 15:39:18 +0300",
-      "image": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_45e6665138ee4c5650f29b4fd587a38a.jpg"
-    },
-    {
-      "title": "Galatasaray Çağdaş Faktoring'de başantrenör Frederic Dusart ile yollar ayrıldı",
-      "link": "https://www.aa.com.tr/tr/spor/galatasaray-cagdas-faktoringde-basantrenor-frederic-dusart-ile-yollar-ayrildi/4168447",
-      "description": "Galatasaray Çağdaş Faktoring Kadın Basketbol Takımı, Fransız başantrenör Frederic Dusart ile yollarını ayırma kararı aldı.",
-      "pubDate": "Wed, 23 Dec 2026 13:44:42 +0300",
-      "image": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_b8559b5bd28151574cce31a41289cf02.jpg"
-    },
-    {
-      "title": "UEFA Başkanı Ceferin, Rusya'nın men edilmesi için \"siyasi baskı\" gördüklerini söyledi",
-      "link": "https://www.aa.com.tr/tr/spor/uefa-baskani-ceferin-rusyanin-men-edilmesi-icin-siyasi-baski-gorduklerini-soyledi/4168242",
-      "description": "UEFA Başkanı Aleksander Ceferin, Rusya'nın futbol turnuvalarından men edilmesi sürecinde \"siyasi baskı\" altında kaldıklarını açıkladı.",
-      "pubDate": "Wed, 23 Dec 2026 12:18:55 +0300",
-      "image": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_87786331b5ffa57d49b0be26e6f9f247.jpg"
-    },
-    {
-      "title": "Chobani Yönetim Kurulu Başkanı Hamdi Ulukaya, Fenerbahçe'ye desteğinin süreceğini belirtti",
-      "link": "https://www.aa.com.tr/tr/spor/chobani-yonetim-kurulu-baskani-hamdi-ulukaya-fenerbahceye-desteginin-surecegini-belirtti/4168201",
-      "description": "Chobani'nin kurucusu ve CEO'su Hamdi Ulukaya, Fenerbahçe'ye desteğinin koşulsuz şekilde süreceğini kaydetti.",
-      "pubDate": "Wed, 23 Dec 2026 11:48:36 +0300",
-      "image": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/23/thumbs_b_c_ad5af0d5c346395cb4ffd41e3eae4766.jpg"
     }
   ]
 }
