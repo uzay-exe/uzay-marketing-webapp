@@ -1,90 +1,90 @@
 {
-  "updated": "2026-12-25T22:26:50.350567+00:00",
+  "updated": "2026-12-26T15:59:47.314184+00:00",
   "source": "Anadolu Ajansı - Spor",
   "items": [
+    {
+      "title": "Zehra Güneş, yılın en iyi 10 kadın voleybolcusu arasına girdi",
+      "link": "https://www.aa.com.tr/tr/spor/zehra-gunes-yilin-en-iyi-10-kadin-voleybolcusu-arasina-girdi/4171800",
+      "description": "A Milli Kadın Voleybol Takımı ve VakıfBank Kulübünün orta oyuncusu Zehra Güneş, 2026'nın en iyi 10 kadın voleybolcusu listesinin 2. sırasında yer aldı.",
+      "pubDate": "Sat, 26 Dec 2026 16:10:20 +0300",
+      "image": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/26/thumbs_b_c_13e4062deba5da27784498a832866e72.jpg"
+    },
+    {
+      "title": "Robinho'dan Cicinho'ya 25 yıldızın terlettiği formalar Sivasspor'a destek için satışta",
+      "link": "https://www.aa.com.tr/tr/spor/robinhodan-cicinhoya-25-yildizin-terlettigi-formalar-sivasspora-destek-icin-satista/4171541",
+      "description": "Trendyol 1. Lig ekiplerinden Ekenler Beton Sivasspor'un taraftarı Bekir Daştan, Brezilyalı yıldızlar Robinho ve Cicinho'nun terlettiği formaların da yer aldığı koleksiyonunu kulübe destek olmak amacıyla açık artırmayla satışa sundu.",
+      "pubDate": "Sat, 26 Dec 2026 11:10:13 +0300",
+      "image": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/26/thumbs_b_c_edb117063fa60e87a21d68ee1dbf2cba.jpg"
+    },
+    {
+      "title": "Trendyol 1. Lig'de ilk devrede 813 sarı, 47 kırmızı kart çıktı",
+      "link": "https://www.aa.com.tr/tr/spor/trendyol-1-ligde-ilk-devrede-813-sari-47-kirmizi-kart-cikti/4171540",
+      "description": "Trendyol 1. Lig'de 2026-2027 sezonunun ilk devresinde oynanan 190 maçta hakemler 813 sarı ve 47 kırmızı kart gösterdi.",
+      "pubDate": "Sat, 26 Dec 2026 11:09:41 +0300",
+      "image": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/26/thumbs_b_c_928390897eaffc290f8cc4bf8376ae07.jpg"
+    },
+    {
+      "title": "Fenerbahçe'de ilk yarının en golcü ismi Mason Greenwood",
+      "link": "https://www.aa.com.tr/tr/spor/fenerbahcede-ilk-yarinin-en-golcu-ismi-mason-greenwood/4171537",
+      "description": "Trendyol Süper Lig'de ilk yarıyı 28 puanla 6. sırada tamamlayan Fenerbahçe'de takımın en golcü ismi Mason Greenwood oldu.",
+      "pubDate": "Sat, 26 Dec 2026 11:07:03 +0300",
+      "image": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/26/thumbs_b_c_e693357bfcceef472bbe4253b5284eed.jpg"
+    },
+    {
+      "title": "Fenerbahçe'nin en istikrarlı ismi Milan Skriniar",
+      "link": "https://www.aa.com.tr/tr/spor/fenerbahcenin-en-istikrarli-ismi-milan-skriniar/4171533",
+      "description": "Trendyol Süper Lig'in ilk bölümünde Fenerbahçe'nin vazgeçilmez ismi kaptan Milan Skriniar oldu.",
+      "pubDate": "Sat, 26 Dec 2026 11:04:35 +0300",
+      "image": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/26/thumbs_b_c_3ab9dee4b633cdb5d3daed67bfe02bff.jpg"
+    },
+    {
+      "title": "Süper Lig'de ilk yarının gol raporu",
+      "link": "https://www.aa.com.tr/tr/spor/super-ligde-ilk-yarinin-gol-raporu/4171532",
+      "description": "Trendyol Süper Lig'in geride kalan 16 maçlık ilk bölümünde futbolseverler 429 gole şahitlik etti.",
+      "pubDate": "Sat, 26 Dec 2026 11:03:52 +0300",
+      "image": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/26/thumbs_b_c_57547e4c33dd6aac77da6b431df1b7b7.jpg"
+    },
+    {
+      "title": "Süper Lig'in ilk bölümünde 9 takım teknik direktör değiştirdi",
+      "link": "https://www.aa.com.tr/tr/spor/super-ligin-ilk-bolumunde-9-takim-teknik-direktor-degistirdi/4171529",
+      "description": "Trendyol Süper Lig'in 16 haftalık bölümünde 9 takım teknik direktör değişikliğine gitti.",
+      "pubDate": "Sat, 26 Dec 2026 11:03:09 +0300",
+      "image": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/26/thumbs_b_c_db13d4dbf3c89248766c710b23a3402a.jpg"
+    },
+    {
+      "title": "Galatasaray'da ligin ilk bölümünün en golcüsü Osimhen",
+      "link": "https://www.aa.com.tr/tr/spor/galatasarayda-ligin-ilk-bolumunun-en-golcusu-osimhen/4171527",
+      "description": "Trendyol Süper Lig'de ilk bölümü lider olarak tamamlayan Galatasaray'da en golcü oyuncu Victor Osimhen oldu.",
+      "pubDate": "Sat, 26 Dec 2026 11:02:25 +0300",
+      "image": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/26/thumbs_b_c_a6267c1eea18621b6c4b90b7ac8d6273.jpg"
+    },
+    {
+      "title": "NBA'de Adem Bonalı Philadelphia 76ers, Los Angeles Lakers'ı 126-104 yendi",
+      "link": "https://www.aa.com.tr/tr/spor/nbade-adem-bonali-philadelphia-76ers-los-angeles-lakersi-126-104-yendi/4171495",
+      "description": "Amerikan Basketbol Ligi'nde (NBA) Adem Bona'nın formasını giydiği Philadelphia 76ers, deplasmanda Los Angeles Lakers'ı 126-104 yendi.",
+      "pubDate": "Sat, 26 Dec 2026 09:49:57 +0300",
+      "image": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/26/thumbs_b_c_430c7c16e85dfe07c8776c358bc59023.jpg"
+    },
+    {
+      "title": "Samsunlu para milli sporcu, kendisine ait Avrupa rekorunu kırmak istiyor",
+      "link": "https://www.aa.com.tr/tr/spor/samsunlu-para-milli-sporcu-kendisine-ait-avrupa-rekorunu-kirmak-istiyor/4171433",
+      "description": "Türkiye Özel Sporcular Spor Federasyonu (TÖSSFED) bünyesinde mücadele eden Samsunlu milli para atletizm sporcusu Edanur Akın, 2024 VIRTUS Avrupa Atletizm Şampiyonası'nda 3000 metre su engelli yarışında kırdığı Avrupa rekorunu geliştirmek istiyor.",
+      "pubDate": "Sat, 26 Dec 2026 00:07:35 +0300",
+      "image": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/26/thumbs_b_c_01125a7e0f357ea1b3c3c956c9c88897.jpg"
+    },
+    {
+      "title": "Minik kayakla atlamacılar şampiyonluk yolunda yükseklik korkularını aşıyor",
+      "link": "https://www.aa.com.tr/tr/spor/minik-kayakla-atlamacilar-sampiyonluk-yolunda-yukseklik-korkularini-asiyor/4171434",
+      "description": "Türkiye'de yalnızca Erzurum'da yapılan kayakla atlama branşında yetişen minik sporcular, geleceğin şampiyonları olma hedefiyle yükseklik korkularını aşarak rampalardan atlıyor.",
+      "pubDate": "Sat, 26 Dec 2026 00:07:57 +0300",
+      "image": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/26/thumbs_b_c_aaed87c367c63a343fd517908c724542.jpg"
+    },
     {
       "title": "Fenerbahçe Tarfin, Halkbank Kadınlar Türkiye Kupası'nda finale yükseldi",
       "link": "https://www.aa.com.tr/tr/spor/fenerbahce-tarfin-halkbank-kadinlar-turkiye-kupasinda-finale-yukseldi/4171356",
       "description": "Halkbank Kadınlar Basketbol Türkiye Kupası yarı finalinde Fenerbahçe Tarfin, Nesibe Aydın Okulları'nı 88-55 yenerek finalde Galatasaray Çağdaş Faktoring'in rakibi oldu.",
       "pubDate": "Fri, 25 Dec 2026 22:39:03 +0300",
       "image": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/25/thumbs_b_c_0f1a65c9e25499d66ac1f2b452ca802d.jpg"
-    },
-    {
-      "title": "Bahçeşehir Koleji, Trabzonspor'u 101-79 mağlup etti",
-      "link": "https://www.aa.com.tr/tr/spor/bahcesehir-koleji-trabzonsporu-101-79-maglup-etti/4171291",
-      "description": "Bahçeşehir Koleji, Türkiye Sigorta Basketbol Süper Ligi'nin 13. haftasında konuk ettiği Trabzonspor'u 101-79 mağlup etti.",
-      "pubDate": "Fri, 25 Dec 2026 20:54:11 +0300",
-      "image": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/25/thumbs_b_c_ad6ea1d0e1a2fca858cba094b883cee2.jpg"
-    },
-    {
-      "title": "Galatasaray Çağdaş Faktoring, Halkbank Kadınlar Türkiye Kupası'nda adını finale yazdırdı",
-      "link": "https://www.aa.com.tr/tr/spor/galatasaray-cagdas-faktoring-halkbank-kadinlar-turkiye-kupasinda-adini-finale-yazdirdi/4171200",
-      "description": "Halkbank Kadınlar Basketbol Türkiye Kupası yarı finalinde Galatasaray Çağdaş Faktoring, BOTAŞ'ı 77-56 yenerek adını finale yazdırdı.",
-      "pubDate": "Fri, 25 Dec 2026 18:57:50 +0300",
-      "image": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/25/thumbs_b_c_90a697e347fb1917fa2a175674ed7720.jpg"
-    },
-    {
-      "title": "Kulüpler Birliği Vakfı, İstanbul'da toplandı",
-      "link": "https://www.aa.com.tr/tr/spor/kulupler-birligi-vakfi-istanbulda-toplandi/4171123",
-      "description": "Kulüpler Birliği Vakfı 2026 yılının son toplantısını yaptı.",
-      "pubDate": "Fri, 25 Dec 2026 17:24:28 +0300",
-      "image": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/25/thumbs_b_c_f67d4508c0b3ec39c47a9a61bfc9f347.jpg"
-    },
-    {
-      "title": "Ziraat Türkiye Kupası'nda son 16 turu kura çekimi yapıldı",
-      "link": "https://www.aa.com.tr/tr/spor/ziraat-turkiye-kupasinda-son-16-turu-kura-cekimi-yapildi/4170978",
-      "description": "Ziraat Türkiye Kupası son 16 turunda eşleşmeler belli oldu. Müsabakalar 12, 13 ve 14 Ocak 2027 tarihlerinde tek maç eleme usulüne göre oynanacak.",
-      "pubDate": "Fri, 25 Dec 2026 15:23:54 +0300",
-      "image": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/25/thumbs_b_c_d50f88b07f8d839755de626a87acc0e4.jpg"
-    },
-    {
-      "title": "Aston Villa, Emiliano Buendia'nın sözleşmesini uzattı",
-      "link": "https://www.aa.com.tr/tr/spor/aston-villa-emiliano-buendianin-sozlesmesini-uzatti/4170941",
-      "description": "İngiltere Premier Lig ekiplerinden Aston Villa, Arjantinli futbolcu Emiliano Buendia ile sözleşme yeniledi.",
-      "pubDate": "Fri, 25 Dec 2026 14:48:41 +0300",
-      "image": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/25/thumbs_b_c_5e4c5afb3252a102657254278c170b05.jpg"
-    },
-    {
-      "title": "Usta satranç oyuncuları, İstanbul'daki Dünya Hızlı ve Yıldırım Şampiyonası'nda hamle yapacak",
-      "link": "https://www.aa.com.tr/tr/spor/usta-satranc-oyunculari-istanbuldaki-dunya-hizli-ve-yildirim-sampiyonasinda-hamle-yapacak/4170920",
-      "description": "Dünya Hızlı ve Yıldırım Satranç Şampiyonası, 26-30 Aralık tarihlerinde İstanbul'da düzenlenecek.",
-      "pubDate": "Fri, 25 Dec 2026 14:28:46 +0300",
-      "image": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/25/thumbs_b_c_0c2b3a750b5a973ca8661c0b11bc8d0a.jpg"
-    },
-    {
-      "title": "PFDK'den 4 Süper Lig kulübüne para cezası",
-      "link": "https://www.aa.com.tr/tr/spor/pfdkden-4-super-lig-kulubune-para-cezasi/4170824",
-      "description": "Türkiye Futbol Federasyonu (TFF) Profesyonel Futbol Disiplin Kurulu (PFDK), Trendyol Süper Lig'den 4 kulübe para cezası verdi.",
-      "pubDate": "Fri, 25 Dec 2026 12:46:32 +0300",
-      "image": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/25/thumbs_b_c_41fcc8bb0d05a4842f0611a2bc33bbc6.jpg"
-    },
-    {
-      "title": "Türk satrancı, yeni antrenörü Ramesh ile \"büyük hamle\" yapacak",
-      "link": "https://www.aa.com.tr/tr/spor/turk-satranci-yeni-antrenoru-ramesh-ile-buyuk-hamle-yapacak/4170786",
-      "description": "Türkiye Satranç Federasyonu (TSF) Başkanı Enes Efendioğlu, A Milli Satranç Takımı'nda antrenörlüğe getirilen Hindistanlı GM Ramachandran Balagurunadan Ramesh ile yeni bir dönemin başlayacağını söyledi.",
-      "pubDate": "Fri, 25 Dec 2026 12:08:45 +0300",
-      "image": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/25/thumbs_b_c_4ada5364775ef52148e54e2bbc4ad09b.jpg"
-    },
-    {
-      "title": "Beşiktaş'ta sezonun ilk bölümünde en çok süre alan futbolcu Alexander Nübel",
-      "link": "https://www.aa.com.tr/tr/spor/besiktasta-sezonun-ilk-bolumunde-en-cok-sure-alan-futbolcu-alexander-nubel/4170708",
-      "description": "Trendyol Süper Lig'de sezonun ilk bölümünde Beşiktaş'ta en çok süre alan futbolcu, Alman kaleci Alexander Nübel oldu.",
-      "pubDate": "Fri, 25 Dec 2026 11:17:53 +0300",
-      "image": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/25/thumbs_b_c_6867987cb9cb8bcecaa5837e820bee13.jpg"
-    },
-    {
-      "title": "Milli sporcular 2026'da 2 bin 91'i altın olmak üzere 6 bin 801 madalya kazandı",
-      "link": "https://www.aa.com.tr/tr/spor/milli-sporcular-2026da-2-bin-91i-altin-olmak-uzere-6-bin-801-madalya-kazandi/4170681",
-      "description": "Milli sporcular, 2026 yılında uluslararası şampiyona ve turnuvalarda 2 bin 91 altın, 2 bin 48 gümüş ve 2 bin 662 bronz olmak üzere toplam 6 bin 801 madalya kazanarak önemli bir başarıya imza attı.",
-      "pubDate": "Fri, 25 Dec 2026 11:08:22 +0300",
-      "image": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/25/thumbs_b_c_e37b4fdeb284a83ffb3c4febd20d0b38.jpg"
-    },
-    {
-      "title": "Galatasaray'da Süper Lig'in ilk 16 haftasında en istikrarlı isim Uğurcan Çakır oldu",
-      "link": "https://www.aa.com.tr/tr/spor/galatasarayda-super-ligin-ilk-16-haftasinda-en-istikrarli-isim-ugurcan-cakir-oldu/4170663",
-      "description": "Trendyol Süper Lig'in ilk bölümünde Galatasaray'da teknik direktör Okan Buruk'un vazgeçilmezi milli file bekçisi Uğurcan Çakır oldu.",
-      "pubDate": "Fri, 25 Dec 2026 11:02:17 +0300",
-      "image": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/25/thumbs_b_c_6a19e71a669a18cc13192b4f83157332.jpg"
     }
   ]
 }
